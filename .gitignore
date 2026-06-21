@@ -1,0 +1,175 @@
+# =============================================================================
+# Embodied & Enactive Mind Distilled — .gitignore  (Psyche L3)
+# =============================================================================
+
+# ── Python ──────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+
+# Distribution / Packaging
+.Python
+build/
+dist/
+eggs/
+.eggs/
+*.egg-info/
+*.egg
+MANIFEST
+sdist/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# ── Jupyter Notebook ─────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+profile_default/
+ipython_config.py
+
+# ── NumPy / SciPy cache ──────────────────────────────────────────────────────
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.joblib
+
+# ── 4E 시뮬레이션 산출물 ─────────────────────────────────────────────────────
+# 감각운동 우연성 모델, 포섭 아키텍처 로봇 실행 로그, 인지 오프로딩 시뮬레이션의 직렬화 결과
+sensorimotor_runs/      # 감각운동 색 지각 서명
+subsumption_runs/       # 포섭 로봇 궤적·층위 로그
+robot_trajectories/
+offloading_sims/        # 인지 오프로딩 작업기억 시뮬레이션
+embodied_concept_runs/  # 체화된 개념 시뮬레이션
+*.trials
+
+# ── Experiment outputs ───────────────────────────────────────────────────────
+# 생성된 그림 (각 챕터)
+# Ch1: 계산주의 가정 도식 · 프레임 문제 · 4E 분리 지도
+# Ch2: 체화된 개념 은유 · 신체 피드백 효과 크기 · 신체 도식
+# Ch3: 인지 오프로딩 곡선 · 분산 인지 도식 · 내장 vs 체화
+# Ch4: 감각운동 우연성 · 색 항등성 재기술 · 변화 맹시 · 행화 vs 예측처리
+# Ch5: 오토와 잉가 도식 · 결합 원칙 · 확장 비판
+# Ch6: 포섭 아키텍처 층위 · 성공/실패 경계 · 심볼 접지
+# Ch7: 감각운동 색 모델 · 포섭 로봇 궤적 · 오프로딩 시뮬레이션
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.pdf
+*.gif
+*.mp4
+
+# 결과 / 로그
+results/
+outputs/
+logs/
+runs/
+*.log
+*.csv
+*.tsv
+
+# ── 매개변수 sweep ───────────────────────────────────────────────────────────
+# 조명·방향·거리 sweep · 포섭 층위 임계값 sweep · 작업기억·외부기억 앙상블
+sweeps/
+param_studies/
+*.db
+*.sqlite
+*.sqlite3
+
+# ── 대규모 시뮬레이션 cache ──────────────────────────────────────────────────
+sim_cache/
+ensemble_cache/
+batch_results/
+
+# ── IDE / Editor ─────────────────────────────────────────────────────────────
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+*.code-workspace
+*.swp
+*.swo
+*~
+\#*\#
+.\#*
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+.directory
+
+# ── Documentation build ──────────────────────────────────────────────────────
+docs/_build/
+docs/generated/
+site/
+.mkdocs_cache/
+
+# ── LaTeX / 수식 PDF 빌드 ────────────────────────────────────────────────────
+# 일부 문서가 .tex 로 분석·유도 수식 export 하는 경우 대비
+*.aux
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.toc
+*.out
+*.bbl
+*.blg
+*.dvi
+*.lof
+*.lot
+
+# ── Secrets / Credentials ────────────────────────────────────────────────────
+.env.local
+.env.*.local
+secrets.py
+credentials.json
+*.pem
+*.key
+
+# ── Test / lint cache ────────────────────────────────────────────────────────
+.hypothesis/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+
+# ── 데이터 (참조·실험 데이터 보존, 원자료는 제외) ────────────────────────────
+data/
+datasets/
+raw/
+processed/
+!data/.gitkeep
