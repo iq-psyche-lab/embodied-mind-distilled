@@ -4,7 +4,7 @@
 
 ### "마음은 뇌에 있다" 고 **말하는 것** 과,
 
-$$\text{Mind} \;=\; f(\text{Brain})\quad\text{vs}\quad \text{Mind} \;=\; f(\text{Brain} \otimes \text{Body} \otimes \text{World})$$
+$$\text{Mind} = f(\text{Brain}) \quad\text{vs}\quad \text{Mind} = f(\text{Brain} \otimes \text{Body} \otimes \text{World})$$
 
 ### 마음이 **뇌-신체-환경 결합 시스템 전체의 속성** 이라는 주장이 — 계산을 부정하는 것이 아니라 **계산의 단위를 다시 긋는 것** 임을 — 아는 것은 **다르다.**
 
@@ -12,27 +12,27 @@ $$\text{Mind} \;=\; f(\text{Brain})\quad\text{vs}\quad \text{Mind} \;=\; f(\text
 
 > *로봇이 "정보를 처리하고 행동을 계획한다" 고 **믿는 것** 과,*
 >
-> $$\text{Brooks: } \text{Intelligence} \;\Leftarrow\; \text{Behavior} \;-\; \text{Representation}$$
+> $$\text{Brooks: } \text{Intelligence} \Leftarrow \text{Behavior} - \text{Representation}$$
 >
 > *Rodney Brooks 가 왜 그 설계를 버리고 **"표상 없는 로봇"** 을 만들었는지 — 포섭 아키텍처가 내부 모델 없이 어떻게 환경 적응 행동을 만들고, 그 성공과 한계가 무엇인지를 아는 것은 다르다.*
 >
 > *"감각운동 우연성" 을 전문 용어로 **아는 것** 과,*
 >
-> $$\text{색 지각} \ne \text{내부 색 표상의 재활성화}, \qquad \text{색 지각} = \text{감각운동 지식의 행사}\;(\text{O'Regan and Noë 2001})$$
+> $$\text{색 지각} \ne \text{내부 색 표상의 재활성화}, \qquad \text{색 지각} = \text{감각운동 지식의 행사}\ (\text{O'Regan and Noë 2001})$$
 >
 > *지각이 표상의 재활성화가 아니라 **세계와의 감각운동 커플링** 임을 — "본다" 는 것이 "이 조명에서 이렇게 움직이면 이 변화가 일어난다" 는 지식임을 — 직접 추적하는 것은 다르다.*
 >
 > *확장된 마음을 **매력적인 슬로건** 으로 받는 것과,*
 >
-> $$\text{Parity Principle: } \text{기능적으로 동등한 외부 과정} \;\equiv\; \text{내부 과정}\;(\text{Clark and Chalmers 1998})$$
+> $$\text{Parity Principle: } \text{기능적으로 동등한 외부 과정} \equiv \text{내부 과정}\ (\text{Clark and Chalmers 1998})$$
 >
 > *오토의 노트북이 잉가의 기억과 정말 동등한가 — 결합 원칙이 어디까지 가고 어디서 진지한 반론에 부딪히는지를 아는 것은 다르다.*
 >
 > *체화 인지가 **하드 문제를 푼다** 고 기대하는 것과,*
 >
-> $$\text{체화는 간극의 *위치* 를 옮긴다}\;(\text{뇌}\to\text{신체-환경}), \quad \text{그러나 간극 *자체* 는 사라지지 않는다}$$
+> $$\text{체화는 간극의 위치 를 옮긴다}\ (\text{뇌}\to\text{신체-환경}), \quad \text{그러나 간극 자체 는 사라지지 않는다}$$
 >
-> *마음을 신체-환경으로 확장해도 "신체 경험에 *왜* 느낌이 있는가" 는 여전히 남는다는 것 — 체화가 설명적 간극을 옮길 뿐 지우지 않는다는 것을 아는 것은 다르다.*
+> *마음을 신체-환경으로 확장해도 "신체 경험에 **왜** 느낌이 있는가" 는 여전히 남는다는 것 — 체화가 설명적 간극을 옮길 뿐 지우지 않는다는 것을 아는 것은 다르다.*
 
 <br/>
 
